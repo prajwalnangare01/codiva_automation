@@ -1,16 +1,7 @@
 {
-  "currentIndex": 146,
-  "totalPosted": 146,
+  "currentIndex": 147,
+  "totalPosted": 147,
   "history": [
-    {
-      "index": 46,
-      "day": 24,
-      "slot": 1,
-      "headline": "CSS variables",
-      "permalink": "https://www.instagram.com/p/DeCmZ7EDFQZ/",
-      "imageUrl": "https://iili.io/nlRQRIt.png",
-      "postedAt": "2026-10-03T17:30:50.351Z"
-    },
     {
       "index": 47,
       "day": 24,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/DgQ71boCdfg/",
       "imageUrl": "https://iili.io/oqyhTb9.png",
       "postedAt": "2026-11-28T00:10:19.902Z"
+    },
+    {
+      "index": 146,
+      "day": 74,
+      "slot": 1,
+      "headline": "useState Hook",
+      "permalink": "https://www.instagram.com/p/DgTMsh8DV4g/",
+      "imageUrl": "https://iili.io/oBaKi8u.png",
+      "postedAt": "2026-11-28T21:16:06.166Z"
     }
   ],
-  "lastPostedTopic": "PROPS VS STATE",
-  "lastPostedAt": "2026-11-28T00:10:19.902Z",
-  "lastPermalink": "https://www.instagram.com/p/DgQ71boCdfg/",
-  "lastImageUrl": "https://iili.io/oqyhTb9.png"
+  "lastPostedTopic": "useState Hook",
+  "lastPostedAt": "2026-11-28T21:16:06.166Z",
+  "lastPermalink": "https://www.instagram.com/p/DgTMsh8DV4g/",
+  "lastImageUrl": "https://iili.io/oBaKi8u.png"
 }
