@@ -1,16 +1,7 @@
 {
-  "currentIndex": 151,
-  "totalPosted": 151,
+  "currentIndex": 152,
+  "totalPosted": 152,
   "history": [
-    {
-      "index": 51,
-      "day": 26,
-      "slot": 2,
-      "headline": "DYNAMIC LAYOUTS",
-      "permalink": "https://www.instagram.com/p/DeIUfELCd2m/",
-      "imageUrl": "https://iili.io/n1x6mJ9.png",
-      "postedAt": "2026-10-05T22:49:44.671Z"
-    },
     {
       "index": 52,
       "day": 27,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/DgZFSx3mHLG/",
       "imageUrl": "https://iili.io/oCMhUFf.png",
       "postedAt": "2026-12-01T04:06:53.388Z"
+    },
+    {
+      "index": 151,
+      "day": 76,
+      "slot": 2,
+      "headline": "MULTIPLE RENDERING PATTERNS",
+      "permalink": "https://www.instagram.com/p/DgZaKeCmOFe/",
+      "imageUrl": "https://iili.io/oChVWuV.png",
+      "postedAt": "2026-12-01T07:09:15.262Z"
     }
   ],
-  "lastPostedTopic": "Conditional rendering",
-  "lastPostedAt": "2026-12-01T04:06:53.388Z",
-  "lastPermalink": "https://www.instagram.com/p/DgZFSx3mHLG/",
-  "lastImageUrl": "https://iili.io/oCMhUFf.png"
+  "lastPostedTopic": "MULTIPLE RENDERING PATTERNS",
+  "lastPostedAt": "2026-12-01T07:09:15.262Z",
+  "lastPermalink": "https://www.instagram.com/p/DgZaKeCmOFe/",
+  "lastImageUrl": "https://iili.io/oChVWuV.png"
 }
