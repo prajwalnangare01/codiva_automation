@@ -1,16 +1,7 @@
 {
-  "currentIndex": 150,
-  "totalPosted": 150,
+  "currentIndex": 151,
+  "totalPosted": 151,
   "history": [
-    {
-      "index": 50,
-      "day": 26,
-      "slot": 1,
-      "headline": "calc() function",
-      "permalink": "https://www.instagram.com/p/DeIJ5GFGAaj/",
-      "imageUrl": "https://iili.io/n1qDYDG.png",
-      "postedAt": "2026-10-05T21:17:11.234Z"
-    },
     {
       "index": 51,
       "day": 26,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/DgV8nttDEHj/",
       "imageUrl": "https://iili.io/oBbT4fI.png",
       "postedAt": "2026-11-29T22:53:20.577Z"
+    },
+    {
+      "index": 150,
+      "day": 76,
+      "slot": 1,
+      "headline": "Conditional rendering",
+      "permalink": "https://www.instagram.com/p/DgZFSx3mHLG/",
+      "imageUrl": "https://iili.io/oCMhUFf.png",
+      "postedAt": "2026-12-01T04:06:53.388Z"
     }
   ],
-  "lastPostedTopic": "SYNTHETIC EVENT GOTCHA",
-  "lastPostedAt": "2026-11-29T22:53:20.577Z",
-  "lastPermalink": "https://www.instagram.com/p/DgV8nttDEHj/",
-  "lastImageUrl": "https://iili.io/oBbT4fI.png"
+  "lastPostedTopic": "Conditional rendering",
+  "lastPostedAt": "2026-12-01T04:06:53.388Z",
+  "lastPermalink": "https://www.instagram.com/p/DgZFSx3mHLG/",
+  "lastImageUrl": "https://iili.io/oCMhUFf.png"
 }
