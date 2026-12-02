@@ -1,16 +1,7 @@
 {
-  "currentIndex": 152,
-  "totalPosted": 152,
+  "currentIndex": 153,
+  "totalPosted": 153,
   "history": [
-    {
-      "index": 52,
-      "day": 27,
-      "slot": 1,
-      "headline": "clamp() function",
-      "permalink": "https://www.instagram.com/p/DeKe_I0iR6K/",
-      "imageUrl": "https://iili.io/n1P0r7f.png",
-      "postedAt": "2026-10-06T18:59:59.937Z"
-    },
     {
       "index": 53,
       "day": 27,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/DgZaKeCmOFe/",
       "imageUrl": "https://iili.io/oChVWuV.png",
       "postedAt": "2026-12-01T07:09:15.262Z"
+    },
+    {
+      "index": 152,
+      "day": 77,
+      "slot": 1,
+      "headline": "Lists & keys",
+      "permalink": "https://www.instagram.com/p/Dgcf6puDHNg/",
+      "imageUrl": "https://iili.io/onqsiwF.png",
+      "postedAt": "2026-12-02T11:57:15.008Z"
     }
   ],
-  "lastPostedTopic": "MULTIPLE RENDERING PATTERNS",
-  "lastPostedAt": "2026-12-01T07:09:15.262Z",
-  "lastPermalink": "https://www.instagram.com/p/DgZaKeCmOFe/",
-  "lastImageUrl": "https://iili.io/oChVWuV.png"
+  "lastPostedTopic": "Lists & keys",
+  "lastPostedAt": "2026-12-02T11:57:15.008Z",
+  "lastPermalink": "https://www.instagram.com/p/Dgcf6puDHNg/",
+  "lastImageUrl": "https://iili.io/onqsiwF.png"
 }
