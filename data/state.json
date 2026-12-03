@@ -1,16 +1,7 @@
 {
-  "currentIndex": 154,
-  "totalPosted": 154,
+  "currentIndex": 155,
+  "totalPosted": 155,
   "history": [
-    {
-      "index": 54,
-      "day": 28,
-      "slot": 1,
-      "headline": "Transitions",
-      "permalink": "https://www.instagram.com/p/DeNUpqKjJQc/",
-      "imageUrl": "https://iili.io/nEEAmWg.png",
-      "postedAt": "2026-10-07T21:27:21.505Z"
-    },
     {
       "index": 55,
       "day": 28,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/DgcuD-5EnJy/",
       "imageUrl": "https://iili.io/onnhwml.png",
       "postedAt": "2026-12-02T14:00:50.066Z"
+    },
+    {
+      "index": 154,
+      "day": 78,
+      "slot": 1,
+      "headline": "React Forms",
+      "permalink": "https://www.instagram.com/p/DgfghFQG2EU/",
+      "imageUrl": "https://iili.io/onUOTiJ.png",
+      "postedAt": "2026-12-03T16:00:12.193Z"
     }
   ],
-  "lastPostedTopic": "WHY UNIQUE KEYS MATTER",
-  "lastPostedAt": "2026-12-02T14:00:50.066Z",
-  "lastPermalink": "https://www.instagram.com/p/DgcuD-5EnJy/",
-  "lastImageUrl": "https://iili.io/onnhwml.png"
+  "lastPostedTopic": "React Forms",
+  "lastPostedAt": "2026-12-03T16:00:12.193Z",
+  "lastPermalink": "https://www.instagram.com/p/DgfghFQG2EU/",
+  "lastImageUrl": "https://iili.io/onUOTiJ.png"
 }
