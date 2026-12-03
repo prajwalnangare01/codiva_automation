@@ -1,16 +1,7 @@
 {
-  "currentIndex": 155,
-  "totalPosted": 155,
+  "currentIndex": 156,
+  "totalPosted": 156,
   "history": [
-    {
-      "index": 55,
-      "day": 28,
-      "slot": 2,
-      "headline": "SMOOTH HOVER EFFECTS",
-      "permalink": "https://www.instagram.com/p/DePrMTUmJH5/",
-      "imageUrl": "https://iili.io/nGCP6Dg.png",
-      "postedAt": "2026-10-08T19:22:50.852Z"
-    },
     {
       "index": 56,
       "day": 29,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/DgfghFQG2EU/",
       "imageUrl": "https://iili.io/onUOTiJ.png",
       "postedAt": "2026-12-03T16:00:12.193Z"
+    },
+    {
+      "index": 155,
+      "day": 78,
+      "slot": 2,
+      "headline": "Controlled components",
+      "permalink": "https://www.instagram.com/p/DgfwsgVmLqT/",
+      "imageUrl": "https://iili.io/on4QuFR.png",
+      "postedAt": "2026-12-03T18:21:33.076Z"
     }
   ],
-  "lastPostedTopic": "React Forms",
-  "lastPostedAt": "2026-12-03T16:00:12.193Z",
-  "lastPermalink": "https://www.instagram.com/p/DgfghFQG2EU/",
-  "lastImageUrl": "https://iili.io/onUOTiJ.png"
+  "lastPostedTopic": "Controlled components",
+  "lastPostedAt": "2026-12-03T18:21:33.076Z",
+  "lastPermalink": "https://www.instagram.com/p/DgfwsgVmLqT/",
+  "lastImageUrl": "https://iili.io/on4QuFR.png"
 }
