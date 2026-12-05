@@ -1,16 +1,7 @@
 {
-  "currentIndex": 159,
-  "totalPosted": 159,
+  "currentIndex": 160,
+  "totalPosted": 160,
   "history": [
-    {
-      "index": 59,
-      "day": 30,
-      "slot": 2,
-      "headline": ":HOVER, :FOCUS, :NTH-CHILD",
-      "permalink": "https://www.instagram.com/p/DeU6mk7mGO9/",
-      "imageUrl": "https://iili.io/nMNOSff.png",
-      "postedAt": "2026-10-10T20:13:42.103Z"
-    },
     {
       "index": 60,
       "day": 31,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/DglPRbxjvws/",
       "imageUrl": "https://iili.io/ooLkmas.png",
       "postedAt": "2026-12-05T21:25:00.240Z"
+    },
+    {
+      "index": 159,
+      "day": 80,
+      "slot": 2,
+      "headline": "Common infinite-loop mistake",
+      "permalink": "https://www.instagram.com/p/DglYdd7mpKZ/",
+      "imageUrl": "https://iili.io/ooZdW21.png",
+      "postedAt": "2026-12-05T22:45:16.960Z"
     }
   ],
-  "lastPostedTopic": "useEffect cleanups",
-  "lastPostedAt": "2026-12-05T21:25:00.240Z",
-  "lastPermalink": "https://www.instagram.com/p/DglPRbxjvws/",
-  "lastImageUrl": "https://iili.io/ooLkmas.png"
+  "lastPostedTopic": "Common infinite-loop mistake",
+  "lastPostedAt": "2026-12-05T22:45:16.960Z",
+  "lastPermalink": "https://www.instagram.com/p/DglYdd7mpKZ/",
+  "lastImageUrl": "https://iili.io/ooZdW21.png"
 }
