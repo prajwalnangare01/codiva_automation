@@ -1,16 +1,7 @@
 {
-  "currentIndex": 158,
-  "totalPosted": 158,
+  "currentIndex": 159,
+  "totalPosted": 159,
   "history": [
-    {
-      "index": 58,
-      "day": 30,
-      "slot": 1,
-      "headline": "CSS Pseudo-classes",
-      "permalink": "https://www.instagram.com/p/DeUq8j-l7OO/",
-      "imageUrl": "https://iili.io/nMjRYXa.png",
-      "postedAt": "2026-10-10T17:56:52.045Z"
-    },
     {
       "index": 59,
       "day": 30,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/Dgi4QlqCUoL/",
       "imageUrl": "https://iili.io/ooa66WQ.png",
       "postedAt": "2026-12-04T23:25:26.082Z"
+    },
+    {
+      "index": 158,
+      "day": 80,
+      "slot": 1,
+      "headline": "useEffect cleanups",
+      "permalink": "https://www.instagram.com/p/DglPRbxjvws/",
+      "imageUrl": "https://iili.io/ooLkmas.png",
+      "postedAt": "2026-12-05T21:25:00.240Z"
     }
   ],
-  "lastPostedTopic": "Dependency array rules",
-  "lastPostedAt": "2026-12-04T23:25:26.082Z",
-  "lastPermalink": "https://www.instagram.com/p/Dgi4QlqCUoL/",
-  "lastImageUrl": "https://iili.io/ooa66WQ.png"
+  "lastPostedTopic": "useEffect cleanups",
+  "lastPostedAt": "2026-12-05T21:25:00.240Z",
+  "lastPermalink": "https://www.instagram.com/p/DglPRbxjvws/",
+  "lastImageUrl": "https://iili.io/ooLkmas.png"
 }
