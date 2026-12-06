@@ -1,16 +1,7 @@
 {
-  "currentIndex": 161,
-  "totalPosted": 161,
+  "currentIndex": 162,
+  "totalPosted": 162,
   "history": [
-    {
-      "index": 61,
-      "day": 31,
-      "slot": 2,
-      "headline": "::BEFORE & ::AFTER",
-      "permalink": "https://www.instagram.com/p/DeXhDgpl4la/",
-      "imageUrl": "https://iili.io/nVCrzb9.png",
-      "postedAt": "2026-10-11T20:28:10.049Z"
-    },
     {
       "index": 62,
       "day": 32,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/Dgn0NoPmmCc/",
       "imageUrl": "https://iili.io/oxR2MDG.png",
       "postedAt": "2026-12-06T21:26:14.546Z"
+    },
+    {
+      "index": 161,
+      "day": 81,
+      "slot": 2,
+      "headline": "Fetching backend data",
+      "permalink": "https://www.instagram.com/p/Dgn9--ZmsBr/",
+      "imageUrl": "https://iili.io/ox5qj72.png",
+      "postedAt": "2026-12-06T22:51:37.786Z"
     }
   ],
-  "lastPostedTopic": "React API calls",
-  "lastPostedAt": "2026-12-06T21:26:14.546Z",
-  "lastPermalink": "https://www.instagram.com/p/Dgn0NoPmmCc/",
-  "lastImageUrl": "https://iili.io/oxR2MDG.png"
+  "lastPostedTopic": "Fetching backend data",
+  "lastPostedAt": "2026-12-06T22:51:37.786Z",
+  "lastPermalink": "https://www.instagram.com/p/Dgn9--ZmsBr/",
+  "lastImageUrl": "https://iili.io/ox5qj72.png"
 }
