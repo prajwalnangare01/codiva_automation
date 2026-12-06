@@ -1,16 +1,7 @@
 {
-  "currentIndex": 160,
-  "totalPosted": 160,
+  "currentIndex": 161,
+  "totalPosted": 161,
   "history": [
-    {
-      "index": 60,
-      "day": 31,
-      "slot": 1,
-      "headline": "Pseudo-elements",
-      "permalink": "https://www.instagram.com/p/DeXSRNUF_U2/",
-      "imageUrl": "https://iili.io/nVqENSV.png",
-      "postedAt": "2026-10-11T18:18:56.916Z"
-    },
     {
       "index": 61,
       "day": 31,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/DglYdd7mpKZ/",
       "imageUrl": "https://iili.io/ooZdW21.png",
       "postedAt": "2026-12-05T22:45:16.960Z"
+    },
+    {
+      "index": 160,
+      "day": 81,
+      "slot": 1,
+      "headline": "React API calls",
+      "permalink": "https://www.instagram.com/p/Dgn0NoPmmCc/",
+      "imageUrl": "https://iili.io/oxR2MDG.png",
+      "postedAt": "2026-12-06T21:26:14.546Z"
     }
   ],
-  "lastPostedTopic": "Common infinite-loop mistake",
-  "lastPostedAt": "2026-12-05T22:45:16.960Z",
-  "lastPermalink": "https://www.instagram.com/p/DglYdd7mpKZ/",
-  "lastImageUrl": "https://iili.io/ooZdW21.png"
+  "lastPostedTopic": "React API calls",
+  "lastPostedAt": "2026-12-06T21:26:14.546Z",
+  "lastPermalink": "https://www.instagram.com/p/Dgn0NoPmmCc/",
+  "lastImageUrl": "https://iili.io/oxR2MDG.png"
 }
