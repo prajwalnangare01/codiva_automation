@@ -1,16 +1,7 @@
 {
-  "currentIndex": 162,
-  "totalPosted": 162,
+  "currentIndex": 163,
+  "totalPosted": 163,
   "history": [
-    {
-      "index": 62,
-      "day": 32,
-      "slot": 1,
-      "headline": "CSS architecture",
-      "permalink": "https://www.instagram.com/p/DeaPJQyD8i6/",
-      "imageUrl": "https://iili.io/nWHGG6J.png",
-      "postedAt": "2026-10-12T21:49:24.470Z"
-    },
     {
       "index": 63,
       "day": 32,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/Dgn9--ZmsBr/",
       "imageUrl": "https://iili.io/ox5qj72.png",
       "postedAt": "2026-12-06T22:51:37.786Z"
+    },
+    {
+      "index": 162,
+      "day": 82,
+      "slot": 1,
+      "headline": "React Router",
+      "permalink": "https://www.instagram.com/p/DgrAALhmimn/",
+      "imageUrl": "https://iili.io/ozJxLMB.png",
+      "postedAt": "2026-12-08T03:07:00.340Z"
     }
   ],
-  "lastPostedTopic": "Fetching backend data",
-  "lastPostedAt": "2026-12-06T22:51:37.786Z",
-  "lastPermalink": "https://www.instagram.com/p/Dgn9--ZmsBr/",
-  "lastImageUrl": "https://iili.io/ox5qj72.png"
+  "lastPostedTopic": "React Router",
+  "lastPostedAt": "2026-12-08T03:07:00.340Z",
+  "lastPermalink": "https://www.instagram.com/p/DgrAALhmimn/",
+  "lastImageUrl": "https://iili.io/ozJxLMB.png"
 }
