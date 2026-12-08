@@ -1,16 +1,7 @@
 {
-  "currentIndex": 163,
-  "totalPosted": 163,
+  "currentIndex": 164,
+  "totalPosted": 164,
   "history": [
-    {
-      "index": 63,
-      "day": 32,
-      "slot": 2,
-      "headline": "ORGANIZING LARGE CSS",
-      "permalink": "https://www.instagram.com/p/DeaYbARAeAA/",
-      "imageUrl": "https://iili.io/nWJ1lpI.png",
-      "postedAt": "2026-10-12T23:10:27.040Z"
-    },
     {
       "index": 64,
       "day": 33,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/DgrAALhmimn/",
       "imageUrl": "https://iili.io/ozJxLMB.png",
       "postedAt": "2026-12-08T03:07:00.340Z"
+    },
+    {
+      "index": 163,
+      "day": 82,
+      "slot": 2,
+      "headline": "SPA client-side navigation",
+      "permalink": "https://www.instagram.com/p/DgrPA-JkXO8/",
+      "imageUrl": "https://iili.io/oz3z84p.png",
+      "postedAt": "2026-12-08T05:18:09.951Z"
     }
   ],
-  "lastPostedTopic": "React Router",
-  "lastPostedAt": "2026-12-08T03:07:00.340Z",
-  "lastPermalink": "https://www.instagram.com/p/DgrAALhmimn/",
-  "lastImageUrl": "https://iili.io/ozJxLMB.png"
+  "lastPostedTopic": "SPA client-side navigation",
+  "lastPostedAt": "2026-12-08T05:18:09.951Z",
+  "lastPermalink": "https://www.instagram.com/p/DgrPA-JkXO8/",
+  "lastImageUrl": "https://iili.io/oz3z84p.png"
 }
