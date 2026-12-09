@@ -1,16 +1,7 @@
 {
-  "currentIndex": 165,
-  "totalPosted": 165,
+  "currentIndex": 166,
+  "totalPosted": 166,
   "history": [
-    {
-      "index": 65,
-      "day": 33,
-      "slot": 2,
-      "headline": "JS IN BROWSER VS NODE",
-      "permalink": "https://www.instagram.com/p/Decxo0cGhB8/",
-      "imageUrl": "https://iili.io/nXB705N.png",
-      "postedAt": "2026-10-13T21:29:19.633Z"
-    },
     {
       "index": 66,
       "day": 34,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/DgtREW1DALi/",
       "imageUrl": "https://iili.io/ozVic5g.png",
       "postedAt": "2026-12-09T00:14:33.698Z"
+    },
+    {
+      "index": 165,
+      "day": 83,
+      "slot": 2,
+      "headline": "Solving prop drilling",
+      "permalink": "https://www.instagram.com/p/DgtdFEQjouH/",
+      "imageUrl": "https://iili.io/ozhzAdl.png",
+      "postedAt": "2026-12-09T01:59:47.007Z"
     }
   ],
-  "lastPostedTopic": "Context API",
-  "lastPostedAt": "2026-12-09T00:14:33.698Z",
-  "lastPermalink": "https://www.instagram.com/p/DgtREW1DALi/",
-  "lastImageUrl": "https://iili.io/ozVic5g.png"
+  "lastPostedTopic": "Solving prop drilling",
+  "lastPostedAt": "2026-12-09T01:59:47.007Z",
+  "lastPermalink": "https://www.instagram.com/p/DgtdFEQjouH/",
+  "lastImageUrl": "https://iili.io/ozhzAdl.png"
 }
