@@ -1,16 +1,7 @@
 {
-  "currentIndex": 167,
-  "totalPosted": 167,
+  "currentIndex": 168,
+  "totalPosted": 168,
   "history": [
-    {
-      "index": 67,
-      "day": 34,
-      "slot": 2,
-      "headline": "CAN YOU PREDICT THE OUTPUT?",
-      "permalink": "https://www.instagram.com/p/DefOLV1IMZC/",
-      "imageUrl": "https://iili.io/nhfcBat.png",
-      "postedAt": "2026-10-14T20:17:09.535Z"
-    },
     {
       "index": 68,
       "day": 35,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/DgwSky6F6yM/",
       "imageUrl": "https://iili.io/oI3WyTQ.png",
       "postedAt": "2026-12-10T04:25:25.747Z"
+    },
+    {
+      "index": 167,
+      "day": 84,
+      "slot": 2,
+      "headline": "Structuring a React app",
+      "permalink": "https://www.instagram.com/p/Dgwf3GAmpRz/",
+      "imageUrl": "https://iili.io/oIfqSwl.png",
+      "postedAt": "2026-12-10T06:21:32.868Z"
     }
   ],
-  "lastPostedTopic": "Component architecture",
-  "lastPostedAt": "2026-12-10T04:25:25.747Z",
-  "lastPermalink": "https://www.instagram.com/p/DgwSky6F6yM/",
-  "lastImageUrl": "https://iili.io/oI3WyTQ.png"
+  "lastPostedTopic": "Structuring a React app",
+  "lastPostedAt": "2026-12-10T06:21:32.868Z",
+  "lastPermalink": "https://www.instagram.com/p/Dgwf3GAmpRz/",
+  "lastImageUrl": "https://iili.io/oIfqSwl.png"
 }
