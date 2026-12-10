@@ -1,16 +1,7 @@
 {
-  "currentIndex": 166,
-  "totalPosted": 166,
+  "currentIndex": 167,
+  "totalPosted": 167,
   "history": [
-    {
-      "index": 66,
-      "day": 34,
-      "slot": 1,
-      "headline": "let, const, var",
-      "permalink": "https://www.instagram.com/p/Dee_TzPmjOn/",
-      "imageUrl": "https://iili.io/nh2MWtj.png",
-      "postedAt": "2026-10-14T18:07:13.813Z"
-    },
     {
       "index": 67,
       "day": 34,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/DgtdFEQjouH/",
       "imageUrl": "https://iili.io/ozhzAdl.png",
       "postedAt": "2026-12-09T01:59:47.007Z"
+    },
+    {
+      "index": 166,
+      "day": 84,
+      "slot": 1,
+      "headline": "Component architecture",
+      "permalink": "https://www.instagram.com/p/DgwSky6F6yM/",
+      "imageUrl": "https://iili.io/oI3WyTQ.png",
+      "postedAt": "2026-12-10T04:25:25.747Z"
     }
   ],
-  "lastPostedTopic": "Solving prop drilling",
-  "lastPostedAt": "2026-12-09T01:59:47.007Z",
-  "lastPermalink": "https://www.instagram.com/p/DgtdFEQjouH/",
-  "lastImageUrl": "https://iili.io/ozhzAdl.png"
+  "lastPostedTopic": "Component architecture",
+  "lastPostedAt": "2026-12-10T04:25:25.747Z",
+  "lastPermalink": "https://www.instagram.com/p/DgwSky6F6yM/",
+  "lastImageUrl": "https://iili.io/oI3WyTQ.png"
 }
