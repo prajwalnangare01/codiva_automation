@@ -1,16 +1,7 @@
 {
-  "currentIndex": 169,
-  "totalPosted": 169,
+  "currentIndex": 170,
+  "totalPosted": 170,
   "history": [
-    {
-      "index": 69,
-      "day": 35,
-      "slot": 2,
-      "headline": "TYPEOF SURPRISES",
-      "permalink": "https://www.instagram.com/p/Dehw0C-F8-A/",
-      "imageUrl": "https://iili.io/nhOhUwx.png",
-      "postedAt": "2026-10-15T19:58:16.549Z"
-    },
     {
       "index": 70,
       "day": 36,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/DgzHQF9HNIT/",
       "imageUrl": "https://iili.io/oIhxX6B.png",
       "postedAt": "2026-12-11T06:44:17.375Z"
+    },
+    {
+      "index": 169,
+      "day": 85,
+      "slot": 2,
+      "headline": "Browser JS vs Node",
+      "permalink": "https://www.instagram.com/p/DgzQ8IyjbUV/",
+      "imageUrl": "https://iili.io/oIw94Ps.png",
+      "postedAt": "2026-12-11T08:08:52.719Z"
     }
   ],
-  "lastPostedTopic": "Node.js architecture",
-  "lastPostedAt": "2026-12-11T06:44:17.375Z",
-  "lastPermalink": "https://www.instagram.com/p/DgzHQF9HNIT/",
-  "lastImageUrl": "https://iili.io/oIhxX6B.png"
+  "lastPostedTopic": "Browser JS vs Node",
+  "lastPostedAt": "2026-12-11T08:08:52.719Z",
+  "lastPermalink": "https://www.instagram.com/p/DgzQ8IyjbUV/",
+  "lastImageUrl": "https://iili.io/oIw94Ps.png"
 }
