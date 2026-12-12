@@ -1,16 +1,7 @@
 {
-  "currentIndex": 171,
-  "totalPosted": 171,
+  "currentIndex": 172,
+  "totalPosted": 172,
   "history": [
-    {
-      "index": 71,
-      "day": 36,
-      "slot": 2,
-      "headline": "== VS ===",
-      "permalink": "https://www.instagram.com/p/DekThuhmh1J/",
-      "imageUrl": "https://iili.io/njYCUCv.png",
-      "postedAt": "2026-10-16T19:40:05.409Z"
-    },
     {
       "index": 72,
       "day": 37,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/Dg1rtfwjMCV/",
       "imageUrl": "https://iili.io/oT2VwdB.png",
       "postedAt": "2026-12-12T06:41:16.868Z"
+    },
+    {
+      "index": 171,
+      "day": 86,
+      "slot": 2,
+      "headline": "Dependencies vs devDependencies",
+      "permalink": "https://www.instagram.com/p/Dg13AhTFILO/",
+      "imageUrl": "https://iili.io/oTKu3nS.png",
+      "postedAt": "2026-12-12T08:20:03.183Z"
     }
   ],
-  "lastPostedTopic": "npm + package.json",
-  "lastPostedAt": "2026-12-12T06:41:16.868Z",
-  "lastPermalink": "https://www.instagram.com/p/Dg1rtfwjMCV/",
-  "lastImageUrl": "https://iili.io/oT2VwdB.png"
+  "lastPostedTopic": "Dependencies vs devDependencies",
+  "lastPostedAt": "2026-12-12T08:20:03.183Z",
+  "lastPermalink": "https://www.instagram.com/p/Dg13AhTFILO/",
+  "lastImageUrl": "https://iili.io/oTKu3nS.png"
 }
