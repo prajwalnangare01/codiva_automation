@@ -1,16 +1,7 @@
 {
-  "currentIndex": 170,
-  "totalPosted": 170,
+  "currentIndex": 171,
+  "totalPosted": 171,
   "history": [
-    {
-      "index": 70,
-      "day": 36,
-      "slot": 1,
-      "headline": "Operators",
-      "permalink": "https://www.instagram.com/p/DekFbkylDij/",
-      "imageUrl": "https://iili.io/nj5qtSe.png",
-      "postedAt": "2026-10-16T17:36:53.720Z"
-    },
     {
       "index": 71,
       "day": 36,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/DgzQ8IyjbUV/",
       "imageUrl": "https://iili.io/oIw94Ps.png",
       "postedAt": "2026-12-11T08:08:52.719Z"
+    },
+    {
+      "index": 170,
+      "day": 86,
+      "slot": 1,
+      "headline": "npm + package.json",
+      "permalink": "https://www.instagram.com/p/Dg1rtfwjMCV/",
+      "imageUrl": "https://iili.io/oT2VwdB.png",
+      "postedAt": "2026-12-12T06:41:16.868Z"
     }
   ],
-  "lastPostedTopic": "Browser JS vs Node",
-  "lastPostedAt": "2026-12-11T08:08:52.719Z",
-  "lastPermalink": "https://www.instagram.com/p/DgzQ8IyjbUV/",
-  "lastImageUrl": "https://iili.io/oIw94Ps.png"
+  "lastPostedTopic": "npm + package.json",
+  "lastPostedAt": "2026-12-12T06:41:16.868Z",
+  "lastPermalink": "https://www.instagram.com/p/Dg1rtfwjMCV/",
+  "lastImageUrl": "https://iili.io/oT2VwdB.png"
 }
