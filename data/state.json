@@ -1,16 +1,7 @@
 {
-  "currentIndex": 172,
-  "totalPosted": 172,
+  "currentIndex": 173,
+  "totalPosted": 173,
   "history": [
-    {
-      "index": 72,
-      "day": 37,
-      "slot": 1,
-      "headline": "Strings",
-      "permalink": "https://www.instagram.com/p/DemjLJ2nYOJ/",
-      "imageUrl": "https://iili.io/nj8sbkv.png",
-      "postedAt": "2026-10-17T16:35:19.293Z"
-    },
     {
       "index": 73,
       "day": 37,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/Dg13AhTFILO/",
       "imageUrl": "https://iili.io/oTKu3nS.png",
       "postedAt": "2026-12-12T08:20:03.183Z"
+    },
+    {
+      "index": 172,
+      "day": 87,
+      "slot": 1,
+      "headline": "Express intro",
+      "permalink": "https://www.instagram.com/p/Dg4HKzQDkiV/",
+      "imageUrl": "https://iili.io/oTX0KWG.png",
+      "postedAt": "2026-12-13T05:19:44.787Z"
     }
   ],
-  "lastPostedTopic": "Dependencies vs devDependencies",
-  "lastPostedAt": "2026-12-12T08:20:03.183Z",
-  "lastPermalink": "https://www.instagram.com/p/Dg13AhTFILO/",
-  "lastImageUrl": "https://iili.io/oTKu3nS.png"
+  "lastPostedTopic": "Express intro",
+  "lastPostedAt": "2026-12-13T05:19:44.787Z",
+  "lastPermalink": "https://www.instagram.com/p/Dg4HKzQDkiV/",
+  "lastImageUrl": "https://iili.io/oTX0KWG.png"
 }
