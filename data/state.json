@@ -1,16 +1,7 @@
 {
-  "currentIndex": 174,
-  "totalPosted": 174,
+  "currentIndex": 175,
+  "totalPosted": 175,
   "history": [
-    {
-      "index": 74,
-      "day": 38,
-      "slot": 1,
-      "headline": "Numbers",
-      "permalink": "https://www.instagram.com/p/DepI5n1HTLd/",
-      "imageUrl": "https://iili.io/nwFM80b.png",
-      "postedAt": "2026-10-18T16:43:27.728Z"
-    },
     {
       "index": 75,
       "day": 38,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/Dg4PhrHlwYI/",
       "imageUrl": "https://iili.io/oTjBZYv.png",
       "postedAt": "2026-12-13T06:32:43.031Z"
+    },
+    {
+      "index": 174,
+      "day": 88,
+      "slot": 1,
+      "headline": "REST API standards",
+      "permalink": "https://www.instagram.com/p/Dg602CmF8RX/",
+      "imageUrl": "https://iili.io/ouHQ6VS.png",
+      "postedAt": "2026-12-14T06:37:17.532Z"
     }
   ],
-  "lastPostedTopic": "First Express server",
-  "lastPostedAt": "2026-12-13T06:32:43.031Z",
-  "lastPermalink": "https://www.instagram.com/p/Dg4PhrHlwYI/",
-  "lastImageUrl": "https://iili.io/oTjBZYv.png"
+  "lastPostedTopic": "REST API standards",
+  "lastPostedAt": "2026-12-14T06:37:17.532Z",
+  "lastPermalink": "https://www.instagram.com/p/Dg602CmF8RX/",
+  "lastImageUrl": "https://iili.io/ouHQ6VS.png"
 }
