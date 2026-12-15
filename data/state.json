@@ -1,16 +1,7 @@
 {
-  "currentIndex": 175,
-  "totalPosted": 175,
+  "currentIndex": 176,
+  "totalPosted": 176,
   "history": [
-    {
-      "index": 75,
-      "day": 38,
-      "slot": 2,
-      "headline": "NAN IN ARRAYS",
-      "permalink": "https://www.instagram.com/p/DepW5JbEuk7/",
-      "imageUrl": "https://iili.io/nwflhYl.png",
-      "postedAt": "2026-10-18T18:45:44.794Z"
-    },
     {
       "index": 76,
       "day": 39,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/Dg602CmF8RX/",
       "imageUrl": "https://iili.io/ouHQ6VS.png",
       "postedAt": "2026-12-14T06:37:17.532Z"
+    },
+    {
+      "index": 175,
+      "day": 88,
+      "slot": 2,
+      "headline": "JWT authentication explained",
+      "permalink": "https://www.instagram.com/p/Dg93VwWDEKy/",
+      "imageUrl": "https://iili.io/ouNzyRR.png",
+      "postedAt": "2026-12-15T10:56:49.900Z"
     }
   ],
-  "lastPostedTopic": "REST API standards",
-  "lastPostedAt": "2026-12-14T06:37:17.532Z",
-  "lastPermalink": "https://www.instagram.com/p/Dg602CmF8RX/",
-  "lastImageUrl": "https://iili.io/ouHQ6VS.png"
+  "lastPostedTopic": "JWT authentication explained",
+  "lastPostedAt": "2026-12-15T10:56:49.900Z",
+  "lastPermalink": "https://www.instagram.com/p/Dg93VwWDEKy/",
+  "lastImageUrl": "https://iili.io/ouNzyRR.png"
 }
