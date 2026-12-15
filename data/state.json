@@ -1,16 +1,7 @@
 {
-  "currentIndex": 176,
-  "totalPosted": 176,
+  "currentIndex": 177,
+  "totalPosted": 177,
   "history": [
-    {
-      "index": 76,
-      "day": 39,
-      "slot": 1,
-      "headline": "Conditionals",
-      "permalink": "https://www.instagram.com/p/DesAQQeID7R/",
-      "imageUrl": "https://iili.io/nwsjZe1.png",
-      "postedAt": "2026-10-19T19:25:39.328Z"
-    },
     {
       "index": 77,
       "day": 39,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/Dg93VwWDEKy/",
       "imageUrl": "https://iili.io/ouNzyRR.png",
       "postedAt": "2026-12-15T10:56:49.900Z"
+    },
+    {
+      "index": 176,
+      "day": 89,
+      "slot": 1,
+      "headline": "MongoDB & Mongoose CRUD",
+      "permalink": "https://www.instagram.com/p/Dg-EzliDTsF/",
+      "imageUrl": "https://iili.io/oukh7qP.png",
+      "postedAt": "2026-12-15T12:54:31.122Z"
     }
   ],
-  "lastPostedTopic": "JWT authentication explained",
-  "lastPostedAt": "2026-12-15T10:56:49.900Z",
-  "lastPermalink": "https://www.instagram.com/p/Dg93VwWDEKy/",
-  "lastImageUrl": "https://iili.io/ouNzyRR.png"
+  "lastPostedTopic": "MongoDB & Mongoose CRUD",
+  "lastPostedAt": "2026-12-15T12:54:31.122Z",
+  "lastPermalink": "https://www.instagram.com/p/Dg-EzliDTsF/",
+  "lastImageUrl": "https://iili.io/oukh7qP.png"
 }
