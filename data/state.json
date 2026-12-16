@@ -1,16 +1,7 @@
 {
-  "currentIndex": 179,
-  "totalPosted": 179,
+  "currentIndex": 0,
+  "totalPosted": 180,
   "history": [
-    {
-      "index": 79,
-      "day": 40,
-      "slot": 2,
-      "headline": "Nested ternary mistakes",
-      "permalink": "https://www.instagram.com/p/DeuplWTk0KP/",
-      "imageUrl": "https://iili.io/nNjp0yG.png",
-      "postedAt": "2026-10-20T20:05:16.233Z"
-    },
     {
       "index": 80,
       "day": 41,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/DhAGKUzjhjw/",
       "imageUrl": "https://iili.io/oAdRiV2.png",
       "postedAt": "2026-12-16T07:44:51.994Z"
+    },
+    {
+      "index": 179,
+      "day": 90,
+      "slot": 2,
+      "headline": "Building a full MERN app end-to-end",
+      "permalink": "https://www.instagram.com/p/DhBnNEgmrWl/",
+      "imageUrl": "https://iili.io/oA5Za29.png",
+      "postedAt": "2026-12-16T21:52:49.252Z"
     }
   ],
-  "lastPostedTopic": "Complete MERN architecture",
-  "lastPostedAt": "2026-12-16T07:44:51.994Z",
-  "lastPermalink": "https://www.instagram.com/p/DhAGKUzjhjw/",
-  "lastImageUrl": "https://iili.io/oAdRiV2.png"
+  "lastPostedTopic": "Building a full MERN app end-to-end",
+  "lastPostedAt": "2026-12-16T21:52:49.252Z",
+  "lastPermalink": "https://www.instagram.com/p/DhBnNEgmrWl/",
+  "lastImageUrl": "https://iili.io/oA5Za29.png"
 }
