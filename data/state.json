@@ -1,16 +1,7 @@
 {
-  "currentIndex": 0,
-  "totalPosted": 180,
+  "currentIndex": 1,
+  "totalPosted": 181,
   "history": [
-    {
-      "index": 80,
-      "day": 41,
-      "slot": 1,
-      "headline": "Loops",
-      "permalink": "https://www.instagram.com/p/DexBRihFypR/",
-      "imageUrl": "https://iili.io/nOa25Yu.png",
-      "postedAt": "2026-10-21T18:10:42.616Z"
-    },
     {
       "index": 81,
       "day": 41,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/DhBnNEgmrWl/",
       "imageUrl": "https://iili.io/oA5Za29.png",
       "postedAt": "2026-12-16T21:52:49.252Z"
+    },
+    {
+      "index": 0,
+      "day": 1,
+      "slot": 1,
+      "headline": "HTML document structure",
+      "permalink": "https://www.instagram.com/p/DhBwBfzCZpd/",
+      "imageUrl": "https://iili.io/oA7DJEl.png",
+      "postedAt": "2026-12-16T23:09:52.461Z"
     }
   ],
-  "lastPostedTopic": "Building a full MERN app end-to-end",
-  "lastPostedAt": "2026-12-16T21:52:49.252Z",
-  "lastPermalink": "https://www.instagram.com/p/DhBnNEgmrWl/",
-  "lastImageUrl": "https://iili.io/oA5Za29.png"
+  "lastPostedTopic": "HTML document structure",
+  "lastPostedAt": "2026-12-16T23:09:52.461Z",
+  "lastPermalink": "https://www.instagram.com/p/DhBwBfzCZpd/",
+  "lastImageUrl": "https://iili.io/oA7DJEl.png"
 }
