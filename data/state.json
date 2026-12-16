@@ -1,16 +1,7 @@
 {
-  "currentIndex": 178,
-  "totalPosted": 178,
+  "currentIndex": 179,
+  "totalPosted": 179,
   "history": [
-    {
-      "index": 78,
-      "day": 40,
-      "slot": 1,
-      "headline": "Ternary operator",
-      "permalink": "https://www.instagram.com/p/DeucHifjLme/",
-      "imageUrl": "https://iili.io/nNXVUKv.png",
-      "postedAt": "2026-10-20T18:07:32.353Z"
-    },
     {
       "index": 79,
       "day": 40,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/Dg__M21IcDG/",
       "imageUrl": "https://iili.io/oAHrYOu.png",
       "postedAt": "2026-12-16T06:44:00.948Z"
+    },
+    {
+      "index": 178,
+      "day": 90,
+      "slot": 1,
+      "headline": "Complete MERN architecture",
+      "permalink": "https://www.instagram.com/p/DhAGKUzjhjw/",
+      "imageUrl": "https://iili.io/oAdRiV2.png",
+      "postedAt": "2026-12-16T07:44:51.994Z"
     }
   ],
-  "lastPostedTopic": "Connecting Express to MongoDB",
-  "lastPostedAt": "2026-12-16T06:44:00.948Z",
-  "lastPermalink": "https://www.instagram.com/p/Dg__M21IcDG/",
-  "lastImageUrl": "https://iili.io/oAHrYOu.png"
+  "lastPostedTopic": "Complete MERN architecture",
+  "lastPostedAt": "2026-12-16T07:44:51.994Z",
+  "lastPermalink": "https://www.instagram.com/p/DhAGKUzjhjw/",
+  "lastImageUrl": "https://iili.io/oAdRiV2.png"
 }
