@@ -1,16 +1,7 @@
 {
-  "currentIndex": 177,
-  "totalPosted": 177,
+  "currentIndex": 178,
+  "totalPosted": 178,
   "history": [
-    {
-      "index": 77,
-      "day": 39,
-      "slot": 2,
-      "headline": "CLEANER CONDITIONS",
-      "permalink": "https://www.instagram.com/p/DesMVdvFJme/",
-      "imageUrl": "https://iili.io/nwQhK8B.png",
-      "postedAt": "2026-10-19T21:11:09.479Z"
-    },
     {
       "index": 78,
       "day": 40,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/Dg-EzliDTsF/",
       "imageUrl": "https://iili.io/oukh7qP.png",
       "postedAt": "2026-12-15T12:54:31.122Z"
+    },
+    {
+      "index": 177,
+      "day": 89,
+      "slot": 2,
+      "headline": "Connecting Express to MongoDB",
+      "permalink": "https://www.instagram.com/p/Dg__M21IcDG/",
+      "imageUrl": "https://iili.io/oAHrYOu.png",
+      "postedAt": "2026-12-16T06:44:00.948Z"
     }
   ],
-  "lastPostedTopic": "MongoDB & Mongoose CRUD",
-  "lastPostedAt": "2026-12-15T12:54:31.122Z",
-  "lastPermalink": "https://www.instagram.com/p/Dg-EzliDTsF/",
-  "lastImageUrl": "https://iili.io/oukh7qP.png"
+  "lastPostedTopic": "Connecting Express to MongoDB",
+  "lastPostedAt": "2026-12-16T06:44:00.948Z",
+  "lastPermalink": "https://www.instagram.com/p/Dg__M21IcDG/",
+  "lastImageUrl": "https://iili.io/oAHrYOu.png"
 }
