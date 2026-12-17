@@ -1,16 +1,7 @@
 {
-  "currentIndex": 2,
-  "totalPosted": 182,
+  "currentIndex": 3,
+  "totalPosted": 183,
   "history": [
-    {
-      "index": 82,
-      "day": 42,
-      "slot": 1,
-      "headline": "for...of loop",
-      "permalink": "https://www.instagram.com/p/Dez0R0JGJrk/",
-      "imageUrl": "https://iili.io/neK74v1.png",
-      "postedAt": "2026-10-22T20:14:55.501Z"
-    },
     {
       "index": 83,
       "day": 42,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/DhD1VKVhdk_/",
       "imageUrl": "https://iili.io/oAQGyXa.png",
       "postedAt": "2026-12-17T18:34:45.395Z"
+    },
+    {
+      "index": 2,
+      "day": 2,
+      "slot": 1,
+      "headline": "Headings & paragraphs",
+      "permalink": "https://www.instagram.com/p/DhEDzjihnz-/",
+      "imageUrl": "https://iili.io/oAtwYj2.png",
+      "postedAt": "2026-12-17T20:41:15.936Z"
     }
   ],
-  "lastPostedTopic": "DOCTYPE explained",
-  "lastPostedAt": "2026-12-17T18:34:45.395Z",
-  "lastPermalink": "https://www.instagram.com/p/DhD1VKVhdk_/",
-  "lastImageUrl": "https://iili.io/oAQGyXa.png"
+  "lastPostedTopic": "Headings & paragraphs",
+  "lastPostedAt": "2026-12-17T20:41:15.936Z",
+  "lastPermalink": "https://www.instagram.com/p/DhEDzjihnz-/",
+  "lastImageUrl": "https://iili.io/oAtwYj2.png"
 }
