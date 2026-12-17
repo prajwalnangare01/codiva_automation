@@ -1,16 +1,7 @@
 {
-  "currentIndex": 1,
-  "totalPosted": 181,
+  "currentIndex": 2,
+  "totalPosted": 182,
   "history": [
-    {
-      "index": 81,
-      "day": 41,
-      "slot": 2,
-      "headline": "FOR VS WHILE",
-      "permalink": "https://www.instagram.com/p/DexPu70kjTe/",
-      "imageUrl": "https://iili.io/nOlOytp.png",
-      "postedAt": "2026-10-21T20:17:05.528Z"
-    },
     {
       "index": 82,
       "day": 42,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/DhBwBfzCZpd/",
       "imageUrl": "https://iili.io/oA7DJEl.png",
       "postedAt": "2026-12-16T23:09:52.461Z"
+    },
+    {
+      "index": 1,
+      "day": 1,
+      "slot": 2,
+      "headline": "DOCTYPE explained",
+      "permalink": "https://www.instagram.com/p/DhD1VKVhdk_/",
+      "imageUrl": "https://iili.io/oAQGyXa.png",
+      "postedAt": "2026-12-17T18:34:45.395Z"
     }
   ],
-  "lastPostedTopic": "HTML document structure",
-  "lastPostedAt": "2026-12-16T23:09:52.461Z",
-  "lastPermalink": "https://www.instagram.com/p/DhBwBfzCZpd/",
-  "lastImageUrl": "https://iili.io/oA7DJEl.png"
+  "lastPostedTopic": "DOCTYPE explained",
+  "lastPostedAt": "2026-12-17T18:34:45.395Z",
+  "lastPermalink": "https://www.instagram.com/p/DhD1VKVhdk_/",
+  "lastImageUrl": "https://iili.io/oAQGyXa.png"
 }
