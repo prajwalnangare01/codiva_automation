@@ -1,16 +1,7 @@
 {
-  "currentIndex": 3,
-  "totalPosted": 183,
+  "currentIndex": 4,
+  "totalPosted": 184,
   "history": [
-    {
-      "index": 83,
-      "day": 42,
-      "slot": 2,
-      "headline": "for...in vs for...of",
-      "permalink": "https://www.instagram.com/p/De2JRw4DCz0/",
-      "imageUrl": "https://iili.io/neN4PVI.png",
-      "postedAt": "2026-10-23T17:56:50.485Z"
-    },
     {
       "index": 84,
       "day": 43,
@@ -901,10 +892,19 @@
       "permalink": "https://www.instagram.com/p/DhEDzjihnz-/",
       "imageUrl": "https://iili.io/oAtwYj2.png",
       "postedAt": "2026-12-17T20:41:15.936Z"
+    },
+    {
+      "index": 3,
+      "day": 2,
+      "slot": 2,
+      "headline": "Heading hierarchy mistakes",
+      "permalink": "https://www.instagram.com/p/DhGYD3JhrMV/",
+      "imageUrl": "https://iili.io/oRlgMpp.png",
+      "postedAt": "2026-12-18T18:16:42.313Z"
     }
   ],
-  "lastPostedTopic": "Headings & paragraphs",
-  "lastPostedAt": "2026-12-17T20:41:15.936Z",
-  "lastPermalink": "https://www.instagram.com/p/DhEDzjihnz-/",
-  "lastImageUrl": "https://iili.io/oAtwYj2.png"
+  "lastPostedTopic": "Heading hierarchy mistakes",
+  "lastPostedAt": "2026-12-18T18:16:42.313Z",
+  "lastPermalink": "https://www.instagram.com/p/DhGYD3JhrMV/",
+  "lastImageUrl": "https://iili.io/oRlgMpp.png"
 }
